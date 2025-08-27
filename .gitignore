@@ -1,0 +1,9 @@
+.venv/
+scripts/__pycache__/
+data/extracted/
+data/lemmatized/
+data/preprocessed/
+system/bin/
+system/resources/python/__pycache__/
+bin/
+*/bin/
